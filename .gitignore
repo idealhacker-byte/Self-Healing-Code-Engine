@@ -1,3 +1,5 @@
+index.html linguist-detectable=false
+
 pycache/
 *.py[cod]
 *$py.class
@@ -13,4 +15,4 @@ _temp_heal_target.py
 Thumbs.db
 .vscode/
 .idea/
-index.html linguist-detectable=false
+
