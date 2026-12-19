@@ -1,0 +1,15 @@
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.bak
+_temp_heal_target.py
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
