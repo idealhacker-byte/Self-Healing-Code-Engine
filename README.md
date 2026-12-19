@@ -18,13 +18,20 @@ Optional API Agent: Collapsible bottom panel to ask questions about your code on
 📁 Project Structure
 
 self-healing-code-engine/
+
 ├── index.html          # Rename self_healing_engine.html -> index.html (for GitHub Pages live preview)
+
 ├── app.py              # Optional Flask + Ollama backend for real Python execution
+
 ├── templates/
 │   └── index.html      # Copy of index.html when running via Flask
+
 ├── requirements.txt    # Python dependencies for backend mode
+
 ├── .gitignore
+
 └── README.md
+
 🚀 Run Locally (Real Backend Mode)
 
 Install dependencies:
