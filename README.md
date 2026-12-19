@@ -58,5 +58,5 @@ Under Build and deployment, select Deploy from a branch.
 
 Choose main branch and / (root) folder, then click Save.
 
-After 1–2 minutes, GitHub will give you a live URL: 
+After 1–2 minutes, GitHub will give you a live URL: https://idealhacker-byte.github.io/Self-Healing-Code-Engine/
 
